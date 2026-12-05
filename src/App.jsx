@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { LanguageProvider } from './context/LanguageContext.jsx'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
+import { FloatingWhatsAppButton } from './components/WhatsAppLink.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Services from './pages/Services.jsx'
@@ -26,6 +27,7 @@ function App() {
             </Routes>
           </main>
           <Footer />
+          <FloatingWhatsAppButton />
         </div>
       </BrowserRouter>
     </LanguageProvider>

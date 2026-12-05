@@ -63,6 +63,15 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .button:hover { transform: translateY(-2px); }
 .button-gold { background: var(--gold); color: var(--brown); }
 .button-gold:hover { background: #d7ba82; }
+.whatsapp-link { display: inline-flex; align-items: center; justify-content: center; gap: 9px; text-decoration: none; }
+.whatsapp-icon { position: relative; display: inline-flex; width: 24px; height: 24px; flex: 0 0 auto; align-items: center; justify-content: center; }
+.whatsapp-icon-phone { position: absolute; top: 7px; left: 7px; }
+.whatsapp-home-link { border-color: rgba(200, 165, 104, .7); }
+.whatsapp-home-link:hover { background: var(--gold); color: var(--brown); }
+.whatsapp-service-link { min-height: 36px; margin-top: 12px; padding: 0 11px; border: 1px solid rgba(200, 165, 104, .55); color: var(--copper); font-size: 11px; transition: background .2s ease, border-color .2s ease; }
+.whatsapp-service-link:hover { border-color: var(--gold); background: #eee7d9; }
+.whatsapp-floating { position: fixed; right: 24px; bottom: 24px; z-index: 25; min-height: 54px; padding: 0 17px; border: 1px solid rgba(200, 165, 104, .9); border-radius: 999px; background: var(--gold); box-shadow: 0 8px 24px rgba(0, 0, 0, .24); color: var(--brown); font-size: 12px; font-weight: 600; transition: background .2s ease, transform .2s ease; }
+.whatsapp-floating:hover { transform: translateY(-2px); background: #d7ba82; }
 .text-link { display: inline-flex; align-items: center; gap: 10px; padding: 4px 0; color: var(--copper); text-decoration: none; font-size: 12px; border-bottom: 1px solid rgba(169, 104, 67, .38); transition: gap .2s ease, color .2s ease; }
 .text-link:hover { gap: 15px; color: var(--brown); }
 .text-link-light { color: var(--ivory); border-color: rgba(245, 240, 229, .38); }
@@ -210,6 +219,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
   .home-hero h1 { font-size: clamp(43px, 12vw, 60px); }
   .hero-description { margin-top: 19px; }
   .hero-meta { margin-top: 33px; }
+  .whatsapp-floating { right: calc(14px + env(safe-area-inset-right)); bottom: calc(14px + env(safe-area-inset-bottom)); width: 52px; min-height: 52px; padding: 0; border-radius: 50%; }
+  .whatsapp-floating > span:last-child { display: none; }
   .hero-visual { justify-self: center; width: min(84%, 350px); }
   .visual-frame { height: auto; }
   .scroll-cue { display: none; }

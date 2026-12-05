@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowRight, MoveUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
+import WhatsAppLink from '../components/WhatsAppLink.jsx'
 import templeRoofingImage from '../assets/images/temple-roofing.jpg'
 
 const highlights = [
@@ -24,6 +25,12 @@ function Home() {
           <div className="hero-actions">
             <Link className="button button-gold" to="/services">{t('exploreServices')} <ArrowRight size={16} /></Link>
             <Link className="text-link text-link-light" to="/about">{t('ourStory')} <MoveUpRight size={15} /></Link>
+            <WhatsAppLink
+              className="button button-outline whatsapp-home-link"
+              message={t('whatsappGeneralMessage')}
+              label={t('whatsappEnquire')}
+              ariaLabel={t('whatsappHomeAriaLabel')}
+            />
           </div>
           <div className="hero-meta">
             <span><strong>25+</strong> {t('yearsExperience')}</span>

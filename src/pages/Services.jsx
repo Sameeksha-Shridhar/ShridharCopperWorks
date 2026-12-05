@@ -1,6 +1,7 @@
 import { ArrowRight, Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
+import WhatsAppLink from '../components/WhatsAppLink.jsx'
 import dwajasthambhaImage from '../assets/images/dwajasthambha.jpg'
 
 const services = [
@@ -42,6 +43,12 @@ function Services() {
                     <img className="service-row-image" src={dwajasthambhaImage} alt={t('dwajasthambhaImageAlt')} />
                   </div>
                 )}
+                <WhatsAppLink
+                  className="whatsapp-service-link"
+                  message={t('whatsappServiceMessage').replace('{service}', t(title))}
+                  label={t('whatsappEnquire')}
+                  ariaLabel={`${t('whatsappEnquire')} - ${t(title)}`}
+                />
               </div>
               <Check className="service-check" size={18} aria-hidden="true" />
             </article>
