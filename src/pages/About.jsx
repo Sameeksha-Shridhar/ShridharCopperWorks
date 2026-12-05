@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
-import templeArchitectureImage from '../assets/images/temple-architecture.webp.webp'
+import templeArchitectureImage from '../assets/images/temple-architecture.webp'
 
 function About() {
   const { t } = useLanguage()
@@ -16,7 +16,9 @@ function About() {
         </div>
       </section>
       <section className="about-story section-wrap">
-        <img className="story-art story-photo" src={templeArchitectureImage} alt={t('aboutImageAlt')} />
+        <div className="story-image-frame">
+          <img className="story-photo" src={templeArchitectureImage} alt={t('aboutImageAlt')} />
+        </div>
         <div className="story-copy">
           <p className="eyebrow eyebrow-dark">{t('aboutBusinessEyebrow')}</p>
           <h2>{t('aboutExperienceTitle')}<br /><em>{t('byDevotion')}</em></h2>

@@ -1,7 +1,7 @@
 import { ArrowRight, Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
-import dwajasthambhaImage from '../assets/images/dwajasthambha.jpg.jpg'
+import dwajasthambhaImage from '../assets/images/dwajasthambha.jpg'
 
 const services = [
   { number: '01', title: 'copperRoofing', description: 'copperRoofingDescription' },
@@ -37,7 +37,11 @@ function Services() {
               <div>
                 <h2>{t(title)}</h2>
                 <p>{t(description)}</p>
-                {number === '05' && <img className="service-row-image" src={dwajasthambhaImage} alt={t('dwajasthambhaImageAlt')} />}
+                {number === '05' && (
+                  <div className="service-row-image-frame">
+                    <img className="service-row-image" src={dwajasthambhaImage} alt={t('dwajasthambhaImageAlt')} />
+                  </div>
+                )}
               </div>
               <Check className="service-check" size={18} aria-hidden="true" />
             </article>

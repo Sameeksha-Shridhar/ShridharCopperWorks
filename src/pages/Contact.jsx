@@ -1,5 +1,6 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
 import { useLanguage } from '../context/useLanguage.js'
+import templeProjectImage from '../assets/images/temple-project.jpg'
 
 function Contact() {
   const { t } = useLanguage()
@@ -24,7 +25,8 @@ function Contact() {
             <div><Mail size={20} /><span><strong>{t('email')}</strong>{t('emailDetailsPending')}</span></div>
           </div>
         </div>
-        <div className="contact-art placeholder-art" role="img" aria-label={t('contactArtworkAlt')}>
+        <div className="contact-art">
+          <img className="contact-photo" src={templeProjectImage} alt={t('contactImageAlt')} />
           <span className="contact-art-ring" />
           <span className="contact-art-copy">{t('templeCraftAcrossIndia')}</span>
           <span className="contact-art-note">{t('shridharUjireKarnataka')}</span>

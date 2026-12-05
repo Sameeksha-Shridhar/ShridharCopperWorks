@@ -1,7 +1,7 @@
 import { ArrowDown, ArrowRight, MoveUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
-import templeRoofingImage from '../assets/images/temple-roofing.jpg.jpg'
+import templeRoofingImage from '../assets/images/temple-roofing.jpg'
 
 const highlights = [
   ['01', 'copperRoofing', 'traditionalCopperRoofing'],

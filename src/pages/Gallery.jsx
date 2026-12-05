@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/useLanguage.js'
-import templeRoofingImage from '../assets/images/temple-roofing.jpg.jpg'
-import dwajasthambhaImage from '../assets/images/dwajasthambha.jpg.jpg'
-import templeArchitectureImage from '../assets/images/temple-architecture.webp.webp'
-import templeProjectImage from '../assets/images/temple-project.jpg.jpg'
+import templeRoofingImage from '../assets/images/temple-roofing.jpg'
+import dwajasthambhaImage from '../assets/images/dwajasthambha.jpg'
+import templeArchitectureImage from '../assets/images/temple-architecture.webp'
+import templeProjectImage from '../assets/images/temple-project.jpg'
 
 const items = [
   ['01', 'templeRoofing', 'copperRoofing', templeRoofingImage, 'roofingImageAlt', '1000 / 623'],
@@ -32,7 +32,9 @@ function Gallery() {
         <div className="gallery-grid">
           {items.map(([number, titleKey, categoryKey, image, altKey, aspectRatio], index) => (
             <div className={`gallery-card gallery-card-${index + 1}`} key={number}>
-              <img className="gallery-photo" src={image} alt={t(altKey)} style={{ aspectRatio }} />
+              <div className="gallery-photo-frame" style={{ aspectRatio }}>
+                <img className="gallery-photo" src={image} alt={t(altKey)} />
+              </div>
               <div className="gallery-caption"><span>{t(categoryKey)}</span><h2>{t(titleKey)}</h2></div>
             </div>
           ))}
